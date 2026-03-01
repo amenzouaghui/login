@@ -1,0 +1,180 @@
+/* Profile.css */
+
+/* Conteneur principal : disposition en deux colonnes */
+.profile-container {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Carte de profil (colonne de gauche) */
+.profile-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px;
+  text-align: center;
+  height: fit-content;
+}
+
+/* Avatar */
+.avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #007bff;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Nom et titre */
+.profile-card h2 {
+  margin: 10px 0 5px;
+  font-size: 24px;
+  color: #333;
+}
+
+.profile-card .title {
+  color: #777;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.profile-card .location {
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+/* Boutons sociaux et d'action */
+.social-buttons,
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.social-buttons button,
+.action-buttons button {
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+/* Boutons "outline" (sociaux) */
+.social-buttons .outline {
+  background-color: transparent;
+  border: 1px solid #007bff;
+  color: #007bff;
+}
+
+.social-buttons .outline:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Boutons d'action */
+.action-buttons .primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.action-buttons .primary:hover {
+  background-color: #0056b3;
+}
+
+.action-buttons .secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.action-buttons .secondary:hover {
+  background-color: #5a6268;
+}
+
+/* Colonne de droite : contenu détaillé */
+.profile-content {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+/* Sections individuelles */
+.section {
+  margin-bottom: 35px;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.section h3 {
+  color: #333;
+  font-size: 20px;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.section h4 {
+  color: #555;
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+
+.section p {
+  color: #666;
+  line-height: 1.6;
+  margin: 5px 0;
+}
+
+/* Badges de compétences */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.skills span {
+  background-color: #f0f0f0;
+  color: #333;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Responsive : passage en colonne sur petits écrans */
+@media (max-width: 768px) {
+  .profile-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .profile-card {
+    max-width: 400px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}

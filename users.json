@@ -1,0 +1,8 @@
+{
+  "users": [
+    { "id": 1, "name": "Ali", "email": "ali@example.com", "password": "123456" },
+    { "id": 2, "name": "Sara", "email": "sara@example.com", "password": "abcdef" },
+    { "id": 3, "name": "Amen", "email": "amen@example.com", "password": "qwerty" },
+    { "id": 4, "name": "Test", "email": "test@example.com", "password": "test123" }
+  ]
+}
